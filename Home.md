@@ -23,3 +23,23 @@ These are the PWM's (Victor):
 This is the digital input:
 
 1. compressor
+
+Joysticks
+
+1. Driving forward/backwards
+
+2. Driving Right and left
+
+3. Rotating right and left
+
+4. Launchwheelspeed
+
+5. angle
+
+Buttons
+
+1. Autolaunch
+
+2. push ball forwards/reverse
+
+3. UNICORN on/off/reverse
