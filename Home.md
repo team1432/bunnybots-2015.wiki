@@ -38,8 +38,8 @@ Joysticks
 
 Buttons
 
-1. Autolaunch
+a. Autolaunch
 
-2. push ball forwards/reverse
+b. push ball forwards/reverse
 
-3. UNICORN on/off/reverse
+x. UNICORN on/off/reverse
