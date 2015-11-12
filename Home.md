@@ -14,11 +14,12 @@ These are the PWM's (Victor):
 
 1. launchwheels
 
-2. driveright
+These are PWM's (Jaguar):
+1. driveright
 
-3. driveleft
+2. driveleft
 
-4. drivecenter
+3. drivecenter
 
 This is the digital input:
 
