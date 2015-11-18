@@ -10,17 +10,15 @@ These are the relays:
 
 2. horns
 
-These are the PWM's (Victor):
+These are the PWM's
 
-1. launchwheels
+1. launchwheels (Victor)
 
-These are PWM's (Jaguar):
+2. driveright (Jaguar)
 
-1. driveright
+3. driveleft (Jaguar)
 
-2. driveleft
-
-3. drivecenter
+4. drivecenter (Jaguar)
 
 This is the digital input:
 
