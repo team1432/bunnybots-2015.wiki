@@ -26,6 +26,8 @@ This is the digital input:
 
 1. compressor
 
+2. ir
+
 Joysticks
 
 1. Driving forward/backwards
