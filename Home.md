@@ -20,6 +20,8 @@ These are the PWM's
 
 4. driveright (Jaguar)
 
+5. scooper (victor)
+
 This is the digital input:
 
 1. compressor
